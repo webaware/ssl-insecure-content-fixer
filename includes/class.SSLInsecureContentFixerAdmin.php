@@ -40,7 +40,7 @@ class SSLInsecureContentFixerAdmin {
 	*/
 	public function printStylesSettings() {
 		echo "<style>\n";
-		readfile(SSLFIX_PLUGIN_ROOT . 'css/settings.css');
+		readfile(SSLFIX_PLUGIN_ROOT . 'static/css/settings.css');
 		echo "</style>\n";
 	}
 
@@ -49,7 +49,7 @@ class SSLInsecureContentFixerAdmin {
 	*/
 	public function printStylesTests() {
 		echo "<style>\n";
-		readfile(SSLFIX_PLUGIN_ROOT . 'css/tests.css');
+		readfile(SSLFIX_PLUGIN_ROOT . 'static/css/tests.css');
 		echo "</style>\n";
 	}
 
@@ -217,7 +217,7 @@ class SSLInsecureContentFixerAdmin {
 
 		$ajax_url = $this->getNoWpAJAX();
 
-		wp_enqueue_script('sslfix-admin-settings', plugins_url("js/admin-settings$min.js", SSLFIX_PLUGIN_FILE), array('jquery'), $ver, true);
+		wp_enqueue_script('sslfix-admin-settings', plugins_url("static/js/admin-settings$min.js", SSLFIX_PLUGIN_FILE), array('jquery'), $ver, true);
 		wp_localize_script('sslfix-admin-settings', 'sslfix', array(
 			'ajax_url_wp'	=> ssl_insecure_content_fix_url(admin_url('admin-ajax.php')),
 			'ajax_url_ssl'	=> ssl_insecure_content_fix_url($ajax_url),
@@ -272,7 +272,7 @@ class SSLInsecureContentFixerAdmin {
 
 		$ajax_url = $this->getNoWpAJAX();
 
-		wp_enqueue_script('sslfix-admin-settings', plugins_url("js/admin-tests$min.js", SSLFIX_PLUGIN_FILE), array('jquery'), $ver, true);
+		wp_enqueue_script('sslfix-admin-settings', plugins_url("static/js/admin-tests$min.js", SSLFIX_PLUGIN_FILE), array('jquery'), $ver, true);
 		wp_localize_script('sslfix-admin-settings', 'sslfix', array(
 			'ajax_url_wp'	=> ssl_insecure_content_fix_url(admin_url('admin-ajax.php')),
 			'ajax_url_ssl'	=> ssl_insecure_content_fix_url($ajax_url),

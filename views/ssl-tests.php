@@ -14,7 +14,7 @@ if (!defined('ABSPATH')) {
 
 	<div id="sslfix-loading">
 		<p><?php esc_html_e('Running tests...', 'ssl-insecure-content-fixer'); ?>
-		<img src="<?php echo esc_url(plugins_url('images/ajax-loader.gif', SSLFIX_PLUGIN_FILE)); ?>" aria-hidden="true" />
+		<img src="<?php echo esc_url(plugins_url('static/images/ajax-loader.gif', SSLFIX_PLUGIN_FILE)); ?>" aria-hidden="true" />
 		</p>
 	</div>
 

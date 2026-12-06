@@ -1,6 +1,7 @@
-/.svn
-/.vscode
-/.wordpress.org
-/.dist
-/node_modules
-/vendor
+/.svn/
+/.vscode/
+/.wordpress.org/
+/.dist/
+/.make-flag*
+/node_modules/
+/vendor/

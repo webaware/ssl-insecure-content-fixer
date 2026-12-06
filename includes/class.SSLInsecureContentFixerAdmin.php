@@ -123,7 +123,7 @@ class SSLInsecureContentFixerAdmin {
 	* add plugin details links on plugins page
 	*/
 	public function pluginDetailsLinks($links, $file) {
-		if ($file == SSLFIX_PLUGIN_NAME) {
+		if ($file === SSLFIX_PLUGIN_NAME) {
 			if (is_network_admin()) {
 				if (current_user_can('manage_network_options')) {
 					$url = network_admin_url('settings.php?page=ssl-insecure-content-fixer');

@@ -2,6 +2,7 @@
 // phpcs:disable Generic.PHP.NoSilencedErrors.Discouraged
 
 // compute the path to the plugin's root folder
+// phpcs:disable Modernize.FunctionCalls.Dirname.FileConstant,Modernize.FunctionCalls.Dirname.Nested
 $sslfix_plugin_root = dirname(dirname(__FILE__)) . '/';
 
 require $sslfix_plugin_root . 'includes/nonces.php';
@@ -167,6 +168,7 @@ function sslfix_environment() {
 	// build server environment to return, without blacklisted keys
 	$env = array_diff_key($_SERVER, $env_blacklist);
 
+	// phpcs:ignore Squiz.PHP.DiscouragedFunctions.Discouraged
 	$response['env'] = print_r($env, 1);
 
 	sslfix_send_json($response);

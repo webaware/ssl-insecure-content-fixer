@@ -207,7 +207,7 @@ class SSLInsecureContentFixer {
 			'fix_level'		=>	'simple',
 			'proxy_fix'		=>	'normal',
 			'fix_specific'	=>	array(
-									'woo_https' => 1
+									'woo_https' => 1,
 								),
 		);
 

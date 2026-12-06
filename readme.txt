@@ -6,9 +6,9 @@ Author URI: https://shop.webaware.com.au/
 Donate link: https://shop.webaware.com.au/donations/?donation_for=SSL+Insecure+Content+Fixer
 Tags: ssl, https, insecure content, partially encrypted, mixed content
 Requires at least: 4.0
-Tested up to: 5.3
+Tested up to: 7.2
 Requires PHP: 5.6
-Stable tag: 2.7.2
+Stable tag: 2.8.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -99,16 +99,17 @@ Great! Tell me which plugin is yours and how to check for your new version, and 
 
 ## Upgrade Notice
 
-### 2.7.2
+### 2.8.0
 
-fixes some hard-coded link elements (e.g. stylesheets) when href is the first attribute
+fixes infinite redirection loop in the block editor when plugin is set for unable to detect HTTPS; requires PHP 5.6+
 
 ## Changelog
 
 The full changelog can be found [on GitHub](https://github.com/webaware/ssl-insecure-content-fixer/blob/master/changelog.md). Recent entries:
 
-### 2.7.2
+### 2.8.0
 
-Released 2018-12-04
+Released 2026/12/06
 
-* fixed: some hard-coded link elements (e.g. stylesheets) when href is the first attribute
+* fixed: infinite redirection loop in the block editor when plugin is set for unable to detect HTTPS
+* changed: source and static folders for .js, .css, image files

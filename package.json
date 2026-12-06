@@ -1,6 +1,6 @@
 {
 	"name": "ssl-insecure-content-fixer",
-	"version": "2.7.3",
+	"version": "2.8.0",
 	"description": "SSL Insecure Content Fixer",
 	"homepage": "https://ssl.webaware.net.au/",
 	"repository": {

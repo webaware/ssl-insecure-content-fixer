@@ -2,6 +2,10 @@
 
 ## Changelog
 
+### 2.7.3, 2026/12/06
+
+* fixed: infinite redirection loop in the block editor when plugin is set for unable to detect HTTPS
+
 ### 2.7.2, 2018-12-04
 
 * fixed: was missing some hard-coded link elements (e.g. stylesheets) when href was the first attribute

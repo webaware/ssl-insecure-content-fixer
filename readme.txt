@@ -5,7 +5,7 @@ Plugin URI: https://ssl.webaware.net.au/
 Author URI: https://shop.webaware.com.au/
 Donate link: https://shop.webaware.com.au/donations/?donation_for=SSL+Insecure+Content+Fixer
 Tags: ssl, https, insecure content, partially encrypted, mixed content
-Requires at least: 4.0
+Requires at least: 4.6
 Tested up to: 7.2
 Requires PHP: 5.6
 Stable tag: 2.8.0
@@ -113,3 +113,4 @@ Released 2026/12/06
 
 * fixed: infinite redirection loop in the block editor when plugin is set for unable to detect HTTPS
 * changed: source and static folders for .js, .css, image files
+* changed: requires PHP 5.6+ and WordPress 4.6+

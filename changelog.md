@@ -6,6 +6,7 @@
 
 * fixed: infinite redirection loop in the block editor when plugin is set for unable to detect HTTPS
 * changed: source and static folders for .js, .css, image files
+* changed: requires PHP 5.6+ and WordPress 4.6+
 
 ### 2.7.2, 2018-12-04
 

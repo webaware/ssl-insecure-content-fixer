@@ -37,8 +37,6 @@ class SSLInsecureContentFixer {
 		$this->proxyFix();
 		$this->configureSiteOnly();
 
-		add_action('init', array($this, 'loadTranslations'));
-
 		if ($this->allowFixer()) {
 			add_action('init', array($this, 'runFilters'), 4);
 
@@ -298,13 +296,6 @@ class SSLInsecureContentFixer {
 		if (!empty($this->options['site_only'])) {
 			$this->process_only_site = site_url('', 'http');
 		}
-	}
-
-	/**
-	* load text translations
-	*/
-	public function loadTranslations() {
-		load_plugin_textdomain('ssl-insecure-content-fixer');
 	}
 
 	/**
